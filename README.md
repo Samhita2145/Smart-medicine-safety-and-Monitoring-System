@@ -104,6 +104,9 @@ Option 2 – If opening HTML manually:
 Just open `frontend/login.html` in browser.
 
 ---
+## 🚀 Live Demo
+
+[Smart Medicine Safety and Monitoring System](https://smart-medicine-safety-and-monitoring.onrender.com/)
 
 ## 📊 System Architecture
 
