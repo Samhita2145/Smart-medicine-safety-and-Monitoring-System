@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Medicine Box Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <!-- HEADER / NAVIGATION BAR -->
+  <header>
+    <h1>Smart Medicine Box Dashboard</h1>
+
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="medicines.html">Medicines</a>
+      <a href="settings.html">Settings</a>
+      <a href="about.html">About</a>
+      <button id="logoutBtn">Logout</button>
+    </nav>
+  </header>
+
+  <!-- MAIN DASHBOARD CONTENT -->
+  <div class="container">
+
+    <!-- Cards -->
+    <div class="cards">
+
+      <!-- Temperature Card -->
+      <div class="card">
+        <h2>Current Temperature</h2>
+        <div id="temp" class="temperature">-- °C</div>
+        <div id="status" class="status">--</div>
+      </div>
+
+      <!-- Cooling System -->
+      <div class="card">
+        <h2>Cooling System</h2>
+        <div id="cooling" class="temperature">--</div>
+      </div>
+
+      <!-- Alerts -->
+      <div class="card">
+        <h2>Alerts</h2>
+        <div id="alerts">No alerts</div>
+      </div>
+
+      <!-- Medicine Safety -->
+      <div class="card">
+        <h2>Medicine Safety</h2>
+        <div id="medSafetyStatus">Checking...</div>
+      </div>
+
+    </div>
+
+    <!-- Temperature Chart -->
+    <div class="chart-container">
+      <h2>Temperature History</h2>
+      <canvas id="tempChart"></canvas>
+    </div>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

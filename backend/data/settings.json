@@ -1,0 +1,5 @@
+{
+  "safeMin": 2,
+  "safeMax": 8,
+  "updateIntervalSec": 2
+}

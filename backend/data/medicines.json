@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "name": "Paracetamol",
+    "expiry": "2025-12-30",
+    "quantity": 20,
+    "dosage": "500mg"
+  },
+  {
+    "id": 2,
+    "name": "Dollo",
+    "expiry": "2026-01-01",
+    "quantity": 30,
+    "dosage": "600mg"
+  },
+  {
+    "id": 3,
+    "name": "insulin",
+    "expiry": "2026-01-25",
+    "quantity": "30",
+    "dosage": "200mg",
+    "requiresColdStorage": true
+  },
+  {
+    "id": 4,
+    "name": "rabies vaccine",
+    "expiry": "2026-01-31",
+    "quantity": "25",
+    "dosage": "400mg",
+    "requiresColdStorage": true
+  },
+  {
+    "id": 5,
+    "name": "Eye drops",
+    "expiry": "2025-12-18",
+    "quantity": "10",
+    "dosage": "100mg",
+    "requiresColdStorage": true
+  },
+  {
+    "id": 6,
+    "name": "Polio",
+    "expiry": "2025-12-07",
+    "quantity": "5",
+    "dosage": "50mg",
+    "requiresColdStorage": false
+  }
+]

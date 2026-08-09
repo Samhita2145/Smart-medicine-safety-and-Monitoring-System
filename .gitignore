@@ -1,0 +1,13 @@
+# Node folders
+backend/node_modules/
+frontend/node_modules/
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# Backup files
+*.tmp
+*.swp

@@ -1,0 +1,94 @@
+/* PAGE LAYOUT */
+body {
+  font-family: Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+  background: #e3f2fd;
+}
+
+header {
+  background: #0288d1;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.container {
+  width: 90%;
+  margin: 20px auto;
+}
+
+/* TABLE STYLING */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th, table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* TAGS */
+.tag {
+  padding: 4px 10px;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+}
+
+.tag.cold {
+  background: red;
+}
+
+.tag.safe {
+  background: green;
+}
+
+/* COLOR CODED ROWS */
+.safe-row {
+  background-color: #e8f5e9 !important;
+}
+
+.expiring-row {
+  background-color: #f8d7da !important;
+}
+
+.expired-row {
+  background-color: red !important;
+}
+
+/* BUTTON */
+.deleteBtn {
+  background: #d32f2f;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background: #b71c1c;
+}

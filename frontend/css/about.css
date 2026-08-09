@@ -1,0 +1,26 @@
+body {
+    background: #e3f2fd;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: #0288d1;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+}
